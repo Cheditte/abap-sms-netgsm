@@ -6,6 +6,8 @@
 
 When a document is ready in SAP, you can notify someone by SMS. Enter the recipients and message in `ZCHE_SMS_NETGSM`. The preview shows how many recipients have valid numbers and how many SMS parts the message will use.
 
+[Read the project article on SAP Community](https://community.sap.com/t5/technology-blog-posts-by-members/sending-sms-from-sap-through-netgsm-with-one-abap-report/ba-p/14526602)
+
 - Copy one executable report into SE38 and activate it. No custom Data Dictionary objects are required.
 - The source targets SAP_BASIS 7.00 syntax for ECC 6.0 and fits within 72 columns per line.
 - Maintain the API user code and password in SM59. The report uses the destination and never reads the password.

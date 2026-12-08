@@ -6,6 +6,8 @@
 
 Bir belge hazır olduğunda ya da bir arka plan işi bittiğinde SAP’den SMS ile haber verebilirsiniz. `ZCHE_SMS_NETGSM` ile mesajı SAP’de hazırlayıp Netgsm üzerinden gönderirsiniz. İlk denemede **Yalnızca önizleme** seçeneğini açık bırakın. Böylece alıcıları, mesajın kaç parçaya bölüneceğini ve tahmini SMS kredisini gönderimden önce görürsünüz.
 
+[SAP Community’de proje yazısını okuyun (İngilizce)](https://community.sap.com/t5/technology-blog-posts-by-members/sending-sms-from-sap-through-netgsm-with-one-abap-report/ba-p/14526602)
+
 - SE38’e tek bir yürütülebilir program kopyalayıp etkinleştirin. Özel Veri Sözlüğü (DDIC) nesnesi gerekmiyor.
 - Kaynak, ECC 6.0 için SAP_BASIS 7.00 sözdizimini hedefler. Her satır en fazla 72 sütundur.
 - API kullanıcı kodunu ve şifreyi yalnızca SM59’a girin. Program hedefi kullanır ve şifreyi okumaz.
